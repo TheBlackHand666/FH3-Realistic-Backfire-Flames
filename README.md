@@ -18,11 +18,12 @@ Works on every car that has backfire.
 - Nothing else: no DLLs, no loaders.
 
 ## Install
-1. Close the game.
-2. Copy the `mediaoverride` folder from the archive into your FH3 `Mount` folder
+1. Download `Realistic_Backfire_Flames_FH3_v1.0.0.zip` from **Releases** (right side of the repo page), not the green **Code** button.
+2. Close the game.
+3. Copy the `mediaoverride` folder from the archive into your FH3 `Mount` folder
    (the one that contains `media`, e.g. `...\Opus_1.0.125.0_x64__8wekyb3d8bbwe\Mount\`).
    If `mediaoverride` already exists, merge the folders.
-3. Start the game.
+4. Start the game.
 
 ## Uninstall
 Delete these files from `Mount\mediaoverride`:
