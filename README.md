@@ -3,6 +3,10 @@
 Reworked exhaust backfire flames for **Forza Horizon 3** (Xbox One build running on **Azimuth**).
 A port of our Forza Horizon 6 fire mod.
 
+🎬 **Showcase video:** https://youtu.be/TP7c0FpMn50
+
+📥 **Download:** [Releases](https://github.com/TheBlackHand666/FH3-Realistic-Backfire-Flames/releases/latest)
+
 ## Features
 - **Blue flash, then an orange fireball** with a yellow core. No more pink tail or white blowout from vanilla.
 - **Longer flame:** 0.6 s instead of 0.15–0.2 s.
